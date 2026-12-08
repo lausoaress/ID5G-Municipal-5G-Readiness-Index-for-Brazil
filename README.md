@@ -140,7 +140,7 @@ Os metadados de citação estão em `CITATION.cff`.
 
 ## Licença
 
-[A definir pelos autores.]
+O código está sob a licença MIT (veja o arquivo `LICENSE`). Os dados de entrada são públicos e pertencem às suas fontes (IBGE e Anatel).
 
 ## Contato
 

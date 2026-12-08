@@ -3,6 +3,7 @@ message: "Se usar este código ou estes dados, cite o artigo e este repositório
 title: "ID5G – Índice Territorial de Prontidão para o 5G nos municípios brasileiros (código e dados)"
 version: 1.0.0
 date-released: 2026-12-08
+license: MIT
 repository-code: "https://github.com/lausoaress/ID5G-Municipal-5G-Readiness-Index-for-Brazil"
 url: "https://github.com/lausoaress/ID5G-Municipal-5G-Readiness-Index-for-Brazil"
 authors:
