@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "Se usar este código ou estes dados, cite o artigo e este repositório."
+title: "ID5G – Índice Territorial de Prontidão para o 5G nos municípios brasileiros (código e dados)"
+version: 1.0.0
+date-released: 2026-12-07
+authors:
+  - family-names: "de Oliveira Silva"
+    given-names: "Julia"
+    affiliation: "Instituto de Economia, Universidade Estadual de Campinas (IE-UNICAMP)"
+  - family-names: "de Santana Vasconcelos"
+    given-names: "Daniel"
+    affiliation: "Universidade Federal de Santa Catarina (UFSC)"
+  - family-names: "Soares da Silva"
+    given-names: "Laura"
+    affiliation: "Universidade Federal de Santa Catarina (UFSC)"
+  - family-names: "Travassos"
+    given-names: "X. L."
+    affiliation: "Universidade Federal de Santa Catarina (UFSC)"
+keywords:
+  - 5G
+  - indicador composto
+  - desigualdade territorial
+  - infraestrutura digital
+  - Brasil

@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ID5G · Prontidão municipal para o 5G</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-figuras="../results/figures/" data-csv="../data/processed/id5g_municipios.csv" data-pdf="../results/relatorio_tecnico_id5g.pdf">
+<div class="shell">
+  <aside class="side" id="side">
+    <div class="brand"><div class="logo">5G</div><div><b>ID5G</b><span id="brandsub">Prontidão municipal</span></div></div>
+    <nav id="nav"></nav>
+    <div class="side-foot"><span id="foot1">5.570 municípios · Censo 2022 · Anatel dez./2022</span><br>IE-UNICAMP · UFSC · SpaceLab UFSC</div>
+  </aside>
+  <div class="main">
+    <header class="top"><button class="burger" id="burger" aria-label="Menu">☰</button><h1 id="titulo"></h1><div class="sp"></div><a class="btn ghost" id="btdados" href="#/dados">Dados</a><div class="lang" id="lang" role="group" aria-label="Idioma / Language"><button type="button" data-l="pt" aria-pressed="true">PT</button><button type="button" data-l="en" aria-pressed="false">EN</button></div></header>
+    <main id="view" class="view"></main>
+  </div>
+</div>
+<div class="lightbox" id="lb" hidden><button id="lbx" aria-label="Fechar">×</button><img id="lbimg" alt=""><p id="lbcap"></p></div>
+<script src="app.js"></script>
+</body>
+</html>

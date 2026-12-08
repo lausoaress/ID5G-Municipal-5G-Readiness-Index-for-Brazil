@@ -1,0 +1,428 @@
+{
+  "n_municipios": 5570,
+  "media": 36.002237,
+  "desvio_padrao": 23.429817,
+  "mediana": 31.72,
+  "classes": {
+    "Muito Baixa": {
+      "municipios": 2636,
+      "participacao_pct": 47.325,
+      "populacao_pct": 16.5337,
+      "pib_total_pct": 5.1306,
+      "pib_per_capita_medio": 16978.3307
+    },
+    "Baixa": {
+      "municipios": 1426,
+      "participacao_pct": 25.6014,
+      "populacao_pct": 13.4615,
+      "pib_total_pct": 7.31,
+      "pib_per_capita_medio": 35303.4269
+    },
+    "Média": {
+      "municipios": 792,
+      "participacao_pct": 14.219,
+      "populacao_pct": 16.585,
+      "pib_total_pct": 12.1354,
+      "pib_per_capita_medio": 63955.9105
+    },
+    "Alta": {
+      "municipios": 413,
+      "participacao_pct": 7.4147,
+      "populacao_pct": 16.0783,
+      "pib_total_pct": 14.8906,
+      "pib_per_capita_medio": 73755.1435
+    },
+    "Muito Alta": {
+      "municipios": 303,
+      "participacao_pct": 5.4399,
+      "populacao_pct": 37.3416,
+      "pib_total_pct": 60.5334,
+      "pib_per_capita_medio": 93414.6931
+    }
+  },
+  "pct_muito_baixa_ou_baixa": 72.926391,
+  "n_alta_ou_muito_alta": 716,
+  "pct_alta_ou_muito_alta": 12.854578,
+  "populacao_alta_ou_muito_alta_pct": 53.419852,
+  "populacao_muito_alta_milhoes": 75.833526,
+  "populacao_total": 203080756.0,
+  "n_todos_componentes_100": 35,
+  "acessos_bl_fixa_milhoes": 44.082687,
+  "acessos_4g5g_milhoes": 188.884825,
+  "componentes": {
+    "media": {
+      "comp_economico": 35.888305,
+      "comp_populacao": 27.304266,
+      "comp_densidade": 27.730831,
+      "comp_banda_larga_fixa": 42.021952,
+      "comp_movel_4g5g": 50.755774
+    },
+    "correlacao_com_id5g": {
+      "comp_economico": 0.852807,
+      "comp_populacao": 0.51775,
+      "comp_densidade": 0.51288,
+      "comp_banda_larga_fixa": 0.681981,
+      "comp_movel_4g5g": 0.708435
+    },
+    "pct_no_teto": {
+      "comp_economico": 10.017953,
+      "comp_populacao": 10.0,
+      "comp_densidade": 10.0,
+      "comp_banda_larga_fixa": 10.017953,
+      "comp_movel_4g5g": 10.017953
+    },
+    "pct_no_piso": {
+      "comp_economico": 10.017953,
+      "comp_populacao": 10.035907,
+      "comp_densidade": 10.017953,
+      "comp_banda_larga_fixa": 10.035907,
+      "comp_movel_4g5g": 10.017953
+    },
+    "media_por_classe": {
+      "Muito Baixa": {
+        "comp_economico": 10.31,
+        "comp_populacao": 16.89,
+        "comp_densidade": 17.19,
+        "comp_banda_larga_fixa": 21.02,
+        "comp_movel_4g5g": 30.37
+      },
+      "Baixa": {
+        "comp_economico": 40.35,
+        "comp_populacao": 23.33,
+        "comp_densidade": 26.32,
+        "comp_banda_larga_fixa": 50.21,
+        "comp_movel_4g5g": 58.42
+      },
+      "Média": {
+        "comp_economico": 69.54,
+        "comp_populacao": 32.97,
+        "comp_densidade": 30.82,
+        "comp_banda_larga_fixa": 59.27,
+        "comp_movel_4g5g": 70.39
+      },
+      "Alta": {
+        "comp_economico": 78.18,
+        "comp_populacao": 52.15,
+        "comp_densidade": 49.11,
+        "comp_banda_larga_fixa": 79.15,
+        "comp_movel_4g5g": 84.79
+      },
+      "Muito Alta": {
+        "comp_economico": 91.8,
+        "comp_populacao": 87.87,
+        "comp_densidade": 88.83,
+        "comp_banda_larga_fixa": 90.47,
+        "comp_movel_4g5g": 94.33
+      }
+    }
+  },
+  "gini": {
+    "id5g_ponderado_pop": 0.251351,
+    "populacao": 0.733167,
+    "pib_total": 0.842576
+  },
+  "quinze_mais_populosos": {
+    "Muito Alta": 10,
+    "Alta": 3,
+    "Média": 2
+  },
+  "spearman_pib_per_capita": 0.874848,
+  "spearman_densidade": 0.366349,
+  "regioes": {
+    "pct_alta_ou_muito_alta": {
+      "Centro-Oeste": 13.91863,
+      "Nordeste": 2.564103,
+      "Norte": 2.444444,
+      "Sudeste": 21.342926,
+      "Sul": 19.983207
+    },
+    "pct_muito_baixa_ou_baixa": {
+      "Centro-Oeste": 56.959315,
+      "Nordeste": 92.530658,
+      "Norte": 86.888889,
+      "Sudeste": 64.688249,
+      "Sul": 55.919395
+    },
+    "sul_sudeste_parcela_das_alta_ou_muito_alta_pct": 82.960894
+  },
+  "capitais": {
+    "n": 27,
+    "alta_ou_muito_alta": 22,
+    "muito_baixa_ou_baixa": 0,
+    "norte_nordeste": 16,
+    "norte_nordeste_acima_da_media_do_estado": 16
+  },
+  "densidade": {
+    "mediana_nacional": 24.29,
+    "centro_sul_abaixo_da_mediana_pct_mb_b": 73.549175,
+    "centro_sul_total_pct_mb_b": 60.463019
+  },
+  "porte": {
+    "ate_20_mil": {
+      "n": 3861,
+      "pct_mb_b": 83.320383
+    },
+    "acima_500_mil": {
+      "n": 41,
+      "pct_a_ma": 85.365854,
+      "muito_alta": 24
+    },
+    "mediana_por_faixa": {
+      "<=5 mil": 27.865,
+      "5-10 mil": 25.65,
+      "10-20 mil": 25.12,
+      "20-50 mil": 38.655,
+      "50-100 mil": 61.4,
+      "100-500 mil": 74.415,
+      ">500 mil": 85.28
+    }
+  },
+  "robustez": {
+    "kappa_20": {
+      "kappa": 20,
+      "n_simulacoes": 10000,
+      "semente": 2024,
+      "spearman": {
+        "media": 0.979087,
+        "min": 0.788399,
+        "max": 0.999791
+      },
+      "permanencia_media_pct": 82.923172,
+      "estavel_90_pct": 48.743268,
+      "cv_medio": 0.173992,
+      "largura_ic90_media": 15.482276,
+      "estabilidade_top10_pct": 100.0,
+      "estabilidade_top50_pct": 94.6116,
+      "uf_spearman": {
+        "media": 0.971591,
+        "min": 0.662393
+      },
+      "uf_ordenacao_identica_pct": 0.07,
+      "uf_deslocamento_max": {
+        "media": 4.6143,
+        "max": 15.0
+      },
+      "uf_mesmas_top5_pct": 66.33,
+      "por_classe": {
+        "Muito Baixa": {
+          "municipios": 2636,
+          "cv_medio": 0.2324,
+          "permanencia": 93.8912,
+          "estavel_90": 79.3247,
+          "largura_ic90": 11.1739
+        },
+        "Baixa": {
+          "municipios": 1426,
+          "cv_medio": 0.147,
+          "permanencia": 76.5257,
+          "estavel_90": 23.352,
+          "largura_ic90": 18.6451
+        },
+        "Média": {
+          "municipios": 792,
+          "cv_medio": 0.126,
+          "permanencia": 62.6544,
+          "estavel_90": 4.6717,
+          "largura_ic90": 23.7308
+        },
+        "Alta": {
+          "municipios": 413,
+          "cv_medio": 0.0918,
+          "permanencia": 66.3971,
+          "estavel_90": 6.2954,
+          "largura_ic90": 21.3221
+        },
+        "Muito Alta": {
+          "municipios": 303,
+          "cv_medio": 0.0303,
+          "permanencia": 93.1188,
+          "estavel_90": 75.2475,
+          "largura_ic90": 8.5584
+        }
+      },
+      "variancia_por_componente_pct": {
+        "comp_economico": 25.583356,
+        "comp_populacao": 22.196943,
+        "comp_densidade": 22.056597,
+        "comp_banda_larga_fixa": 14.136559,
+        "comp_movel_4g5g": 16.026544
+      },
+      "variancia_media": {
+        "analitica": 27.503459,
+        "simulada": 27.67405
+      },
+      "peso_economico_p5_p95": [
+        0.272459,
+        0.631765
+      ],
+      "permanencia_por_distancia_pct": {
+        "ate_0,5": 50.82886,
+        "acima_de_5": 93.431471
+      }
+    },
+    "kappa_50": {
+      "kappa": 50,
+      "n_simulacoes": 10000,
+      "semente": 2024,
+      "spearman": {
+        "media": 0.991309,
+        "min": 0.908097,
+        "max": 0.999951
+      },
+      "permanencia_media_pct": 88.814652,
+      "estavel_90_pct": 63.877917,
+      "cv_medio": 0.111531,
+      "largura_ic90_media": 9.969525,
+      "estabilidade_top10_pct": 100.0,
+      "estabilidade_top50_pct": 96.7386,
+      "uf_spearman": {
+        "media": 0.983741,
+        "min": 0.887668
+      },
+      "uf_ordenacao_identica_pct": 0.33,
+      "uf_deslocamento_max": {
+        "media": 3.7139,
+        "max": 11.0
+      },
+      "uf_mesmas_top5_pct": 87.46,
+      "por_classe": {
+        "Muito Baixa": {
+          "municipios": 2636,
+          "cv_medio": 0.149,
+          "permanencia": 95.9313,
+          "estavel_90": 86.7602,
+          "largura_ic90": 7.2365
+        },
+        "Baixa": {
+          "municipios": 1426,
+          "cv_medio": 0.0942,
+          "permanencia": 84.8351,
+          "estavel_90": 52.3142,
+          "largura_ic90": 12.017
+        },
+        "Média": {
+          "municipios": 792,
+          "cv_medio": 0.0807,
+          "permanencia": 75.3329,
+          "estavel_90": 19.8232,
+          "largura_ic90": 15.1535
+        },
+        "Alta": {
+          "municipios": 413,
+          "cv_medio": 0.0588,
+          "permanencia": 77.8525,
+          "estavel_90": 26.1501,
+          "largura_ic90": 13.628
+        },
+        "Muito Alta": {
+          "municipios": 303,
+          "cv_medio": 0.0194,
+          "permanencia": 95.812,
+          "estavel_90": 85.8086,
+          "largura_ic90": 5.5731
+        }
+      },
+      "variancia_por_componente_pct": {
+        "comp_economico": 25.583356,
+        "comp_populacao": 22.196943,
+        "comp_densidade": 22.056597,
+        "comp_banda_larga_fixa": 14.136559,
+        "comp_movel_4g5g": 16.026544
+      },
+      "variancia_media": {
+        "analitica": 11.324954,
+        "simulada": 11.3879
+      },
+      "peso_economico_p5_p95": [
+        0.336858,
+        0.563809
+      ],
+      "permanencia_por_distancia_pct": {
+        "ate_0,5": 52.980351,
+        "acima_de_5": 97.767104
+      }
+    },
+    "kappa_100": {
+      "kappa": 100,
+      "n_simulacoes": 10000,
+      "semente": 2024,
+      "spearman": {
+        "media": 0.995626,
+        "min": 0.952645,
+        "max": 0.999981
+      },
+      "permanencia_media_pct": 91.997169,
+      "estavel_90_pct": 74.32675,
+      "cv_medio": 0.078926,
+      "largura_ic90_media": 7.025246,
+      "estabilidade_top10_pct": 100.0,
+      "estabilidade_top50_pct": 97.638,
+      "uf_spearman": {
+        "media": 0.988977,
+        "min": 0.949939
+      },
+      "uf_ordenacao_identica_pct": 0.83,
+      "uf_deslocamento_max": {
+        "media": 3.1604,
+        "max": 8.0
+      },
+      "uf_mesmas_top5_pct": 96.24,
+      "por_classe": {
+        "Muito Baixa": {
+          "municipios": 2636,
+          "cv_medio": 0.1055,
+          "permanencia": 97.1116,
+          "estavel_90": 90.4401,
+          "largura_ic90": 5.0978
+        },
+        "Baixa": {
+          "municipios": 1426,
+          "cv_medio": 0.0666,
+          "permanencia": 89.1168,
+          "estavel_90": 65.7083,
+          "largura_ic90": 8.5013
+        },
+        "Média": {
+          "municipios": 792,
+          "cv_medio": 0.057,
+          "permanencia": 82.4495,
+          "estavel_90": 43.1818,
+          "largura_ic90": 10.6279
+        },
+        "Alta": {
+          "municipios": 413,
+          "cv_medio": 0.0416,
+          "permanencia": 83.7995,
+          "estavel_90": 48.6683,
+          "largura_ic90": 9.5921
+        },
+        "Muito Alta": {
+          "municipios": 303,
+          "cv_medio": 0.0137,
+          "permanencia": 97.1893,
+          "estavel_90": 91.0891,
+          "largura_ic90": 3.9316
+        }
+      },
+      "variancia_por_componente_pct": {
+        "comp_economico": 25.583356,
+        "comp_populacao": 22.196943,
+        "comp_densidade": 22.056597,
+        "comp_banda_larga_fixa": 14.136559,
+        "comp_movel_4g5g": 16.026544
+      },
+      "variancia_media": {
+        "analitica": 5.718541,
+        "simulada": 5.689402
+      },
+      "peso_economico_p5_p95": [
+        0.369452,
+        0.530462
+      ],
+      "permanencia_por_distancia_pct": {
+        "ate_0,5": 54.269956,
+        "acima_de_5": 99.332145
+      }
+    }
+  }
+}

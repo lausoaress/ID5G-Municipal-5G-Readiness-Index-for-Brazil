@@ -1,0 +1,248 @@
+{
+  "kappa_20": {
+    "kappa": 20,
+    "n_simulacoes": 10000,
+    "semente": 2024,
+    "spearman": {
+      "media": 0.979087,
+      "min": 0.788399,
+      "max": 0.999791
+    },
+    "permanencia_media_pct": 82.923172,
+    "estavel_90_pct": 48.743268,
+    "cv_medio": 0.173992,
+    "largura_ic90_media": 15.482276,
+    "estabilidade_top10_pct": 100.0,
+    "estabilidade_top50_pct": 94.6116,
+    "uf_spearman": {
+      "media": 0.971591,
+      "min": 0.662393
+    },
+    "uf_ordenacao_identica_pct": 0.07,
+    "uf_deslocamento_max": {
+      "media": 4.6143,
+      "max": 15.0
+    },
+    "uf_mesmas_top5_pct": 66.33,
+    "por_classe": {
+      "Muito Baixa": {
+        "municipios": 2636,
+        "cv_medio": 0.2324,
+        "permanencia": 93.8912,
+        "estavel_90": 79.3247,
+        "largura_ic90": 11.1739
+      },
+      "Baixa": {
+        "municipios": 1426,
+        "cv_medio": 0.147,
+        "permanencia": 76.5257,
+        "estavel_90": 23.352,
+        "largura_ic90": 18.6451
+      },
+      "Média": {
+        "municipios": 792,
+        "cv_medio": 0.126,
+        "permanencia": 62.6544,
+        "estavel_90": 4.6717,
+        "largura_ic90": 23.7308
+      },
+      "Alta": {
+        "municipios": 413,
+        "cv_medio": 0.0918,
+        "permanencia": 66.3971,
+        "estavel_90": 6.2954,
+        "largura_ic90": 21.3221
+      },
+      "Muito Alta": {
+        "municipios": 303,
+        "cv_medio": 0.0303,
+        "permanencia": 93.1188,
+        "estavel_90": 75.2475,
+        "largura_ic90": 8.5584
+      }
+    },
+    "variancia_por_componente_pct": {
+      "comp_economico": 25.583356,
+      "comp_populacao": 22.196943,
+      "comp_densidade": 22.056597,
+      "comp_banda_larga_fixa": 14.136559,
+      "comp_movel_4g5g": 16.026544
+    },
+    "variancia_media": {
+      "analitica": 27.503459,
+      "simulada": 27.67405
+    },
+    "peso_economico_p5_p95": [
+      0.272459,
+      0.631765
+    ],
+    "permanencia_por_distancia_pct": {
+      "ate_0,5": 50.82886,
+      "acima_de_5": 93.431471
+    }
+  },
+  "kappa_50": {
+    "kappa": 50,
+    "n_simulacoes": 10000,
+    "semente": 2024,
+    "spearman": {
+      "media": 0.991309,
+      "min": 0.908097,
+      "max": 0.999951
+    },
+    "permanencia_media_pct": 88.814652,
+    "estavel_90_pct": 63.877917,
+    "cv_medio": 0.111531,
+    "largura_ic90_media": 9.969525,
+    "estabilidade_top10_pct": 100.0,
+    "estabilidade_top50_pct": 96.7386,
+    "uf_spearman": {
+      "media": 0.983741,
+      "min": 0.887668
+    },
+    "uf_ordenacao_identica_pct": 0.33,
+    "uf_deslocamento_max": {
+      "media": 3.7139,
+      "max": 11.0
+    },
+    "uf_mesmas_top5_pct": 87.46,
+    "por_classe": {
+      "Muito Baixa": {
+        "municipios": 2636,
+        "cv_medio": 0.149,
+        "permanencia": 95.9313,
+        "estavel_90": 86.7602,
+        "largura_ic90": 7.2365
+      },
+      "Baixa": {
+        "municipios": 1426,
+        "cv_medio": 0.0942,
+        "permanencia": 84.8351,
+        "estavel_90": 52.3142,
+        "largura_ic90": 12.017
+      },
+      "Média": {
+        "municipios": 792,
+        "cv_medio": 0.0807,
+        "permanencia": 75.3329,
+        "estavel_90": 19.8232,
+        "largura_ic90": 15.1535
+      },
+      "Alta": {
+        "municipios": 413,
+        "cv_medio": 0.0588,
+        "permanencia": 77.8525,
+        "estavel_90": 26.1501,
+        "largura_ic90": 13.628
+      },
+      "Muito Alta": {
+        "municipios": 303,
+        "cv_medio": 0.0194,
+        "permanencia": 95.812,
+        "estavel_90": 85.8086,
+        "largura_ic90": 5.5731
+      }
+    },
+    "variancia_por_componente_pct": {
+      "comp_economico": 25.583356,
+      "comp_populacao": 22.196943,
+      "comp_densidade": 22.056597,
+      "comp_banda_larga_fixa": 14.136559,
+      "comp_movel_4g5g": 16.026544
+    },
+    "variancia_media": {
+      "analitica": 11.324954,
+      "simulada": 11.3879
+    },
+    "peso_economico_p5_p95": [
+      0.336858,
+      0.563809
+    ],
+    "permanencia_por_distancia_pct": {
+      "ate_0,5": 52.980351,
+      "acima_de_5": 97.767104
+    }
+  },
+  "kappa_100": {
+    "kappa": 100,
+    "n_simulacoes": 10000,
+    "semente": 2024,
+    "spearman": {
+      "media": 0.995626,
+      "min": 0.952645,
+      "max": 0.999981
+    },
+    "permanencia_media_pct": 91.997169,
+    "estavel_90_pct": 74.32675,
+    "cv_medio": 0.078926,
+    "largura_ic90_media": 7.025246,
+    "estabilidade_top10_pct": 100.0,
+    "estabilidade_top50_pct": 97.638,
+    "uf_spearman": {
+      "media": 0.988977,
+      "min": 0.949939
+    },
+    "uf_ordenacao_identica_pct": 0.83,
+    "uf_deslocamento_max": {
+      "media": 3.1604,
+      "max": 8.0
+    },
+    "uf_mesmas_top5_pct": 96.24,
+    "por_classe": {
+      "Muito Baixa": {
+        "municipios": 2636,
+        "cv_medio": 0.1055,
+        "permanencia": 97.1116,
+        "estavel_90": 90.4401,
+        "largura_ic90": 5.0978
+      },
+      "Baixa": {
+        "municipios": 1426,
+        "cv_medio": 0.0666,
+        "permanencia": 89.1168,
+        "estavel_90": 65.7083,
+        "largura_ic90": 8.5013
+      },
+      "Média": {
+        "municipios": 792,
+        "cv_medio": 0.057,
+        "permanencia": 82.4495,
+        "estavel_90": 43.1818,
+        "largura_ic90": 10.6279
+      },
+      "Alta": {
+        "municipios": 413,
+        "cv_medio": 0.0416,
+        "permanencia": 83.7995,
+        "estavel_90": 48.6683,
+        "largura_ic90": 9.5921
+      },
+      "Muito Alta": {
+        "municipios": 303,
+        "cv_medio": 0.0137,
+        "permanencia": 97.1893,
+        "estavel_90": 91.0891,
+        "largura_ic90": 3.9316
+      }
+    },
+    "variancia_por_componente_pct": {
+      "comp_economico": 25.583356,
+      "comp_populacao": 22.196943,
+      "comp_densidade": 22.056597,
+      "comp_banda_larga_fixa": 14.136559,
+      "comp_movel_4g5g": 16.026544
+    },
+    "variancia_media": {
+      "analitica": 5.718541,
+      "simulada": 5.689402
+    },
+    "peso_economico_p5_p95": [
+      0.369452,
+      0.530462
+    ],
+    "permanencia_por_distancia_pct": {
+      "ate_0,5": 54.269956,
+      "acima_de_5": 99.332145
+    }
+  }
+}

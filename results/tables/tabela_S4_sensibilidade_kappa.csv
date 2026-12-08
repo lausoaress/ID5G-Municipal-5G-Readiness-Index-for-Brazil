@@ -1,0 +1,8 @@
+,kappa=20,kappa=50,kappa=100
+spearman_medio,0.979,0.991,0.996
+spearman_minimo,0.788,0.908,0.953
+permanencia_media_pct,82.923,88.815,91.997
+estavel_90_pct,48.743,63.878,74.327
+estabilidade_top50_pct,94.612,96.739,97.638
+uf_spearman_medio,0.972,0.984,0.989
+uf_mesmas_top5_pct,66.33,87.46,96.24

@@ -1,0 +1,6 @@
+componente,variavel,peso,correlacao_com_id5g
+comp_economico,pib_per_capita,0.45,0.853
+comp_populacao,populacao,0.15,0.518
+comp_densidade,densidade_populacional,0.15,0.513
+comp_banda_larga_fixa,bl_fixa_por_100hab,0.125,0.682
+comp_movel_4g5g,movel_4g5g_por_100hab,0.125,0.708
