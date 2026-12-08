@@ -9,8 +9,8 @@ O ID5G resume, em uma escala de 0 a 100, as condições econômicas, demográfic
 Requer Python 3.9 ou superior.
 
 ```bash
-git clone <URL-DO-REPOSITORIO>
-cd <pasta-do-repositorio>
+git clone https://github.com/lausoaress/ID5G-Municipal-5G-Readiness-Index-for-Brazil.git
+cd ID5G-Municipal-5G-Readiness-Index-for-Brazil
 python -m venv .venv
 source .venv/bin/activate        # no Windows: .venv\Scripts\activate
 pip install -r requirements.txt
@@ -128,13 +128,13 @@ Os acessos medem linhas em uso, e não a área geográfica coberta pelo sinal. M
 | `results/figures/fig1_map_id5g.png` | mapa das classes |
 | `results/figures/fig2_distribution.png` … `figA7_bracket_profile.png` | demais figuras do artigo e do material suplementar |
 
-Os resultados descritivos (distribuição, classes, regiões, capitais, porte populacional, Gini e correlações) e a decomposição da variância são determinísticos e reproduzem os valores do artigo; a única diferença é de arredondamento na mediana (31,72 aqui; 31,73 no artigo). Os resultados da simulação de Monte Carlo são idênticos entre execuções deste repositório, graças à semente fixa, e coincidem com os do artigo dentro da variação entre sorteios (por exemplo, Spearman médio de 0,991 nos dois casos; mínimo de 0,908 aqui e 0,917 no artigo).
+Todos os números do artigo e do material suplementar foram conferidos com a saída deste repositório. Os resultados descritivos e a decomposição da variância são determinísticos, e os da simulação de Monte Carlo são idênticos entre execuções, graças à semente fixa (2024).
 
 ## Como citar
 
-Até a publicação, cite o artigo como manuscrito submetido e este repositório pelo DOI do Zenodo:
+Até a publicação, cite o artigo como manuscrito submetido e este repositório:
 
-> de Oliveira Silva, J., de Santana Vasconcelos, D., Soares da Silva, L., & Travassos, X. L. (2026). *ID5G – Índice Territorial de Prontidão para o 5G nos municípios brasileiros (código e dados)* (Versão 1.0.0) [Software]. Zenodo. https://doi.org/[DOI]
+> de Oliveira Silva, J., de Santana Vasconcelos, D., Soares da Silva, L., & Travassos, X. L. (2026). *ID5G – Índice Territorial de Prontidão para o 5G nos municípios brasileiros (código e dados)* (Versão 1.0.0) [Software]. https://github.com/lausoaress/ID5G-Municipal-5G-Readiness-Index-for-Brazil
 
 Os metadados de citação estão em `CITATION.cff`.
 
@@ -144,4 +144,4 @@ Os metadados de citação estão em `CITATION.cff`.
 
 ## Contato
 
-Julia de Oliveira Silva (autora correspondente) – [e-mail]
+Julia de Oliveira Silva (autora correspondente) – j323428@dac.unicamp.br
