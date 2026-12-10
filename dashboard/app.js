@@ -50,7 +50,7 @@ const dados = async () => D || (D = await (await fetch('data.json')).json());
 const PAGES = [['visao', 'Visão geral', 'Overview', '◧'], ['municipios', 'Municípios', 'Municipalities', '▤'], ['estados', 'Estados e regiões', 'States and regions', '◩'], ['figuras', 'Figuras', 'Figures', '▣'], ['metodo', 'Metodologia', 'Methodology', '≡'], ['dados', 'Dados', 'Data', '⇩']];
 function moldura() {
   document.documentElement.lang = LANG == 'en' ? 'en' : 'pt-BR';
-  $('#nav').innerHTML = PAGES.map(p => `<a href="#/${p[0]}" data-p="${p[0]}"><i>${p[3]}</i>${t(p[1], p[2])}</a>`).join('');
+  $('#nav').innerHTML = PAGES.map(p => `<a href="#/${p[0]}" data-p="${p[0]}" title="${t(p[1], p[2])}"><i>${p[3]}</i>${t(p[1], p[2])}</a>`).join('');
   $('#brandsub').textContent = t('Prontidão municipal', 'Municipal readiness');
   $('#foot1').textContent = t('5.570 municípios · Censo 2022 · Anatel dez./2022', '5,570 municipalities · 2022 Census · Anatel Dec./2022');
   $('#btdados').textContent = t('Dados', 'Data');
