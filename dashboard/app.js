@@ -5,6 +5,15 @@ const $ = s => document.querySelector(s), esc = s => String(s).replace(/[&<>"]/g
 
 let LANG = 'pt';
 try { const s = localStorage.getItem('id5g-lang'); if (s == 'pt' || s == 'en') LANG = s; } catch (e) {}
+let TEMA = 'claro';
+try { if (localStorage.getItem('id5g-tema') == 'escuro') TEMA = 'escuro'; } catch (e) {}
+function aplicaTema() {
+  if (TEMA == 'escuro') document.documentElement.setAttribute('data-theme', 'dark'); else document.documentElement.removeAttribute('data-theme');
+  const b = document.getElementById('tema'); if (!b) return;
+  b.textContent = TEMA == 'escuro' ? '☀' : '☾';
+  b.setAttribute('aria-label', TEMA == 'escuro' ? t('Usar tema claro', 'Use light theme') : t('Usar tema escuro', 'Use dark theme'));
+  b.title = b.getAttribute('aria-label');
+}
 const t = (pt, en) => LANG == 'en' ? en : pt;
 const nf = (v, d = 0) => new Intl.NumberFormat(LANG == 'en' ? 'en-US' : 'pt-BR', {maximumFractionDigits: d, minimumFractionDigits: d}).format(v ?? 0);
 const mi = v => nf(v / 1e6, 1) + t(' mi', ' M');
@@ -47,8 +56,10 @@ function moldura() {
   $('#btdados').textContent = t('Dados', 'Data');
   $('#lang').querySelectorAll('button').forEach(b => { b.classList.toggle('on', b.dataset.l == LANG); b.setAttribute('aria-pressed', b.dataset.l == LANG); });
   $('#lbx').setAttribute('aria-label', t('Fechar', 'Close'));
+  aplicaTema();
   $('#burger').setAttribute('aria-label', 'Menu');
 }
+$('#tema').onclick = () => { TEMA = TEMA == 'escuro' ? 'claro' : 'escuro'; try { localStorage.setItem('id5g-tema', TEMA); } catch (e) {} aplicaTema(); };
 $('#burger').onclick = () => $('#side').classList.toggle('open');
 $('#lang').onclick = e => {
   const l = e.target.dataset && e.target.dataset.l; if (!l || l == LANG) return;
