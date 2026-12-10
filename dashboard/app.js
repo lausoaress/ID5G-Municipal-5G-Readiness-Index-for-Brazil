@@ -60,7 +60,7 @@ function moldura() {
   $('#burger').setAttribute('aria-label', 'Menu');
 }
 $('#tema').onclick = () => { TEMA = TEMA == 'escuro' ? 'claro' : 'escuro'; try { localStorage.setItem('id5g-tema', TEMA); } catch (e) {} aplicaTema(); };
-$('#burger').onclick = () => $('#side').classList.toggle('open');
+$('#burger').onclick = () => $('#side').classList.toggle(matchMedia('(max-width:860px)').matches ? 'open' : 'fechado');
 $('#lang').onclick = e => {
   const l = e.target.dataset && e.target.dataset.l; if (!l || l == LANG) return;
   LANG = l; try { localStorage.setItem('id5g-lang', l); } catch (err) {}
